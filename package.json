@@ -1,0 +1,21 @@
+{
+  "name": "taps-express-db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:migrate": "tsx src/cli.ts migrate",
+    "db:info": "tsx src/cli.ts info",
+    "db:reset": "tsx src/cli.ts reset",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "oracledb": "^26.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/oracledb": "^26.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  }
+}

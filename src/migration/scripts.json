@@ -1,0 +1,12 @@
+[
+  { "file": "ddl/sequences/create_users_seq.sql", "kind": "versioned", "version": "1.1", "description": "create users seq" },
+  { "file": "ddl/tables/create_users_table.sql", "kind": "versioned", "version": "1.2", "description": "create users table" },
+  { "file": "ddl/sequences/create_notes_seq.sql", "kind": "versioned", "version": "1.3", "description": "create notes seq" },
+  { "file": "ddl/tables/create_notes_table.sql", "kind": "versioned", "version": "1.4", "description": "create notes table" },
+  { "file": "ddl/packages/notes_pkg_1_spec.sql", "kind": "repeatable", "description": "notes pkg 1 spec" },
+  { "file": "ddl/packages/notes_pkg_2_body.sql", "kind": "repeatable", "description": "notes pkg 2 body" },
+  { "file": "ddl/packages/users_pkg_1_spec.sql", "kind": "repeatable", "description": "users pkg 1 spec" },
+  { "file": "ddl/packages/users_pkg_2_body.sql", "kind": "repeatable", "description": "users pkg 2 body" },
+  { "file": "ddl/triggers/notes_bu_trg.sql", "kind": "repeatable", "description": "notes bu trg" },
+  { "file": "grant_app_user.sql", "kind": "callback", "description": "grant app user" }
+]

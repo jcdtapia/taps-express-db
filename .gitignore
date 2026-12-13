@@ -1,0 +1,9 @@
+node_modules/
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.migrate.example
+
+*.log
+.DS_Store
